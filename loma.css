@@ -1,0 +1,222 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(206, 18%, 83%);
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    ;
+}
+
+.id {
+    border-radius: 10PX;
+    margin-bottom: 10px;
+    width: 80%;
+    margin: auto;
+    background-color: hsl(210.91deg 76.65% 19.52%);
+    text-align: center;
+    margin-bottom: 10PX;
+}
+
+.id h1 {
+    color: #ffffff;
+    padding-top: 18px;
+}
+
+.id h2 {
+    color: #ffffff;
+}
+
+.parent a {
+    background-color:
+        hsl(210.99deg 52% 34.31%);
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #ffffff;
+    text-decoration: none;
+
+}
+
+.id .parent {
+    padding-bottom: 17px;
+}
+
+.about {
+    background-color:
+        hsl(0deg 0% 100%);
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10PX;
+    margin-bottom: 10PX;
+    padding: 15px;
+    color: hsl(211, 23%, 46%);
+}
+
+.about .size {
+    font-size: small;
+}
+
+.about img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 25px;
+
+}
+
+
+span {
+    color: hsl(211, 85%, 15%);
+    ;
+}
+
+
+.clear-fix {
+    clear: both;
+}
+
+.My-skills {
+    color: #200087;
+    border-radius: 10px;
+    padding: 15px;
+    width: 80%;
+    margin: auto;
+    background-color:
+     hsl(0deg 0% 100%);
+    margin-bottom: 10PX;
+
+}
+
+.My-skills p {
+    color: #56667d;
+}
+
+.My-skills h4 {
+    color: #155799;
+}
+
+.skills {
+    background-color: oklch(0.98 0 0);
+    float: left;
+    width: 23%;
+    margin-right: 1.7%;
+    padding: 12px;
+    border-radius: 9px;
+    border: 1px solid #e0e5eb;
+
+}
+
+
+
+.My-Experience {
+    width: 80%;
+    margin: 0 auto 16px;
+    padding: 24px;
+    background-color: hsl(0deg 0% 100%);
+    border-radius: 12px;
+    display: block;
+}
+
+.child {
+    background-color: #f8fafc;
+    border: 1px solid #e6eef7;
+    border-left: 4px solid #16528e;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.child2 {
+    margin-bottom: 0;
+}
+
+.child img {
+    float: left;
+    width: 68px;
+    height: 68px;
+    border-radius: 10px;
+    padding: 6px;
+    margin-right: 18px;
+    background-color: #ffffff;
+    border: 1px solid #dde6f0;
+    object-fit: cover;
+}
+
+.child-text {
+    overflow: hidden;
+}
+
+.child-text h4 {
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.child-text h5 {
+    color: #155799;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.exp-date {
+    color: #475569;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.exp-desc {
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+.contact {
+    background-color:
+        oklch(0.4 0.1 252.91);
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.contact-link a {
+    background-color:
+        oklch(0.4 0.1 252.91);
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: #ded5d5;
+    text-decoration: none;
+}
+
+.contact {
+    background-color: hsl(210.91deg 76.65% 19.52%);
+    margin-bottom: 10PX;
+    color: aliceblue;
+
+}
+
+.footer {
+    color: aliceblue;
+    background-color: oklch(18.821% 0.04459 259.653);
+    width: 80%;
+    height: 80px;
+    text-align: center;
+
+    margin: auto;
+    border-radius: 10px;
+    padding: 20px 0;
+
+
+}
+
+.footer span {
+    color: oklch(51.176% 0.09175 236.203)
+}
